@@ -35,3 +35,7 @@ cargo fmt --check
   the pwio /etc/passwd update (passwd.PID->passwd.lock, passwd-
   backup, passwd+ rename, lckpwdf). `--extrausers` switches the passwd
   dbname to /var/lib/extrausers/passwd.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-chfn-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
