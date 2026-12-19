@@ -1,6 +1,6 @@
 ---
 name: sigmaos-chfn-maintenance
-description: Maintain SigmaOS-chfn (system): chfn(1)-compatible finger information changer
+description: "Maintain SigmaOS-chfn (system): chfn(1)-compatible finger information changer"
 ---
 
 # SigmaOS-chfn Maintenance & Parity Skill
