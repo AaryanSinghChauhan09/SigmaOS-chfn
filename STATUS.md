@@ -18,7 +18,7 @@
 
 ## Contract
 
-- Provides:  chfn
+- Provides:  `chfn`
 - Depends on:
 - Interconnect hook: `tools-sigmaos.sh`
 
